@@ -5,7 +5,7 @@ A simple Linux GUI application to convert images in a folder to PNG format.
 ## Features
 
 - Select a folder containing images.
-- Convert all images (jpg, jpeg, bmp, etc.) to PNG.
+- Convert all images (jpg, jpeg, bmp, webp, heic, etc.) to PNG.
 - Progress bar and status updates.
 
 ## Requirements
@@ -13,6 +13,7 @@ A simple Linux GUI application to convert images in a folder to PNG format.
 - Python 3.x
 - Tkinter (usually included with Python)
 - Pillow
+- pillow-heif
 
 ## Installation
 

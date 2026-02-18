@@ -1,5 +1,9 @@
 import os
 from PIL import Image
+import pillow_heif
+
+# Register HEIF opener
+pillow_heif.register_heif_opener()
 
 def convert_images(folder_path, callback=None):
     """
@@ -13,7 +17,7 @@ def convert_images(folder_path, callback=None):
         raise ValueError("Invalid folder path")
 
     files = [f for f in os.listdir(folder_path) if os.path.isfile(os.path.join(folder_path, f))]
-    image_extensions = {'.jpg', '.jpeg', '.bmp', '.gif', '.tiff', '.webp'}
+    image_extensions = {'.jpg', '.jpeg', '.bmp', '.gif', '.tiff', '.webp', '.heic', '.heif'}
     images_to_convert = [f for f in files if os.path.splitext(f)[1].lower() in image_extensions]
     
     total_images = len(images_to_convert)
